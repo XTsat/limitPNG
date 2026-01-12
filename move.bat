@@ -1,3 +1,3 @@
-copy /y app.asar release\limitPNG_64_beta5\resources\
-copy /y app.asar release\limitPNG_32_beta5\resources\
-pause
+copy /y app.asar D:\Software\PortableApps\limitPNG_64\resources
+ping 127.0.0.1 -n 2 >nul
+exit
