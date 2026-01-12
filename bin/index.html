@@ -19,7 +19,7 @@
 
 <div id="vue_app" class="animated-q zoomIn" style="-webkit-app-region: drag">
 
-<div  class="title"  onmousedown="if(event.button ==2){ fileCompare()}" onclick="openUrl('http://nullice.com/limitPNG/')">limitPNG <span class="ver">BETA5</span></div>
+<div  class="title"  onmousedown="if(event.button ==2){ fileCompare()}" onclick="openUrl('https://github.com/XTsat/limitPNG')">limitPNG <span class="ver">BETA5</span></div>
     <!--<h1>Hello World!</h1>-->
     <!--We are using node script>document.write(process.versions.node)</script>,-->
     <!--Chrome <script>document.write(process.versions.chrome)</script>,-->
@@ -41,8 +41,15 @@
                 <option value="4">{{thread-4?'4':'4<'}}</option>
                 <option value="5">{{thread-5?'5':'5<'}}</option>
                 <option value="6">{{thread-6?'6':'6<'}}</option>
-                <!--<option value="7">{{thread-7?'7':'7<'}}</option>-->
-                <!--<option value="8">{{thread-8?'8':'8<'}}</option>-->
+                <option value="7">{{thread-7?'7':'7<'}}</option>
+                <option value="8">{{thread-8?'8':'8<'}}</option>
+                <!-- <option disabled>&nbsp;</option> -->
+                <option value="12">{{thread-12?'12':'12<'}}</option>
+                <option value="16">{{thread-16?'16':'16<'}}</option>
+                <option value="24">{{thread-24?'24':'24<'}}</option>
+                <option value="32">{{thread-32?'32':'32<'}}</option>
+                <option value="48">{{thread-48?'48':'48<'}}</option>
+                <option value="64">{{thread-64?'64':'64<'}}</option>
              </select>
         </button>
 
@@ -83,12 +90,12 @@
                     <span class="animated  fadeInUp"> {{z.size_new/z.size_old | filter_file_size_pre }} </span>
                 </div>
 
-                <div class="wave_box" v-if="z.doing">
-                    <div v-bind:class="{ 'wave': z.doing}" class='-one anime'></div>
-                    <div v-bind:class="{ 'wave': z.doing}" class=' -two anime'></div>
-                    <div v-bind:class="{ 'wave': z.doing}" class=' -three anime'></div>
-                    <div v-bind:class="{ 'wave': z.doing}" class=' -four anime'></div>
-                    <div v-bind:class="{ 'wave': z.doing}" class=' -five anime'></div>
+                <div class="wave_box" v-if="z.doing && thread &lt;= 8">
+                    <div v-bind:class="{ 'wave': z.doing && thread &lt;= 8}" class=' -one anime'></div>
+                    <!-- <div v-bind:class="{ 'wave': z.doing && thread &lt;= 6}" class=' -two anime'></div>
+                    <div v-bind:class="{ 'wave': z.doing && thread &lt;= 5}" class=' -three anime'></div>
+                    <div v-bind:class="{ 'wave': z.doing && thread &lt;= 4}" class=' -four anime'></div>
+                    <div v-bind:class="{ 'wave': z.doing && thread &lt;= 3}" class=' -five anime'></div> -->
                 </div>
             </div>
         </div>
